@@ -1,0 +1,5 @@
+token.dpapi
+config.json
+last_ip.txt
+*.log
+*.log.old
